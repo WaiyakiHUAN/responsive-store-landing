@@ -1,0 +1,16 @@
+style.css
+/* General Reset */
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Hero Section Styling */
+.hero {
+    background: url('https://via.placeholder.com/1200x500') center/cover no-repeat;
+    height: 70vh;
+}
+
+/* Footer links hover */
+footer a:hover {
+    text-decoration: underline;
+}
